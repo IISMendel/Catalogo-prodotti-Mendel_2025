@@ -1,0 +1,1342 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <title>Catalogo Prodotti 2025 – IIS Mendel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Esposizione e vendita di prodotti erboristici realizzati dall'IIS Gregorio Mendel di Villa Cortese: miscele aromatiche, oli, prodotti per la cura della persona, candele e fragranze." />
+  <!-- Referrer policy per l'embed YouTube -->
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+  <meta property="og:title" content="Catalogo Prodotti 2025 – IIS Mendel" />
+  <meta property="og:description" content="Dal giardino delle piante… l’officina delle fragranze. Prodotti erboristici realizzati dagli studenti dell’IIS Mendel." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://iismendel.github.io/" />
+
+  <style>
+    :root {
+      --mendel-green: #166534;
+      --mendel-green-soft: #dcfce7;
+      --mendel-gold: #facc15;
+      --mendel-dark: #052e16;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --bg-light: #f9fafb;
+      --bg-body: #f3f4f6;
+      --white: #ffffff;
+      --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.14);
+      --radius-xl: 1.5rem;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-main);
+      background: radial-gradient(circle at top left, #e0f2fe 0, #f9fafb 40%, #f3f4f6 100%);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(16px);
+      background: linear-gradient(to bottom, rgba(249, 250, 251, 0.94), rgba(249, 250, 251, 0.85));
+      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+    }
+
+    .nav {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 20%, #bbf7d0 0, #16a34a 40%, #052e16 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ecfdf3;
+      font-weight: 800;
+      box-shadow: 0 10px 25px rgba(22, 163, 74, 0.6);
+      font-size: 0.9rem;
+    }
+
+    .brand-text-main {
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      color: var(--mendel-dark);
+    }
+
+    .brand-text-sub {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.85rem;
+    }
+
+    .nav-pill {
+      padding: 0.15rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(22, 163, 74, 0.08);
+      color: var(--mendel-dark);
+      border: 1px solid rgba(22, 101, 52, 0.2);
+    }
+
+    .nav-link-main {
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      background: #111827;
+      color: #f9fafb;
+      border: 1px solid rgba(15, 23, 42, 0.8);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.5);
+    }
+
+    .nav-link-main span:last-child {
+      opacity: 0.7;
+      font-size: 0.8em;
+    }
+
+    main {
+      flex: 1;
+    }
+
+    .section {
+      padding: 2.5rem 1.25rem;
+    }
+
+    .section.hero {
+      padding-top: 3rem;
+      padding-bottom: 3rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 2.25rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      background: linear-gradient(to right, rgba(22, 163, 74, 0.08), rgba(251, 191, 36, 0.09));
+      font-size: 0.78rem;
+      color: #0f172a;
+      margin-bottom: 0.75rem;
+    }
+
+    .eyebrow-badge {
+      padding: 0.12rem 0.55rem;
+      border-radius: 999px;
+      background: #22c55e;
+      color: #052e16;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      font-size: 0.62rem;
+    }
+
+    h1 {
+      font-size: clamp(2.05rem, 3vw, 2.7rem);
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+      margin: 0 0 0.9rem;
+      color: #020617;
+    }
+
+    h1 span.highlight {
+      color: var(--mendel-green);
+      position: relative;
+    }
+
+    h1 span.highlight::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -0.2rem;
+      width: 100%;
+      height: 0.35rem;
+      background: linear-gradient(to right, rgba(34, 197, 94, 0.18), rgba(250, 204, 21, 0.25));
+      z-index: -1;
+      border-radius: 999px;
+    }
+
+    .hero-lead {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      max-width: 36rem;
+      margin-bottom: 1.3rem;
+    }
+
+    .hero-info-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.4rem;
+      font-size: 0.85rem;
+      color: #0f172a;
+    }
+
+    .hero-info-pill {
+      padding: 0.4rem 0.8rem;
+      border-radius: 999px;
+      background: rgba(22, 163, 74, 0.06);
+      border: 1px solid rgba(22, 163, 74, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .hero-info-pill strong {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--mendel-dark);
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .btn {
+      border-radius: 999px;
+      padding: 0.6rem 1.25rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: transform 0.08s ease, box-shadow 0.08s ease, background 0.12s ease;
+    }
+
+    .btn-primary {
+      background: radial-gradient(circle at 20% 0%, #facc15 0, #f97316 22%, #166534 75%);
+      color: #fefce8;
+      box-shadow: 0 16px 40px rgba(22, 163, 74, 0.6);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 22px 55px rgba(22, 163, 74, 0.7);
+    }
+
+    .btn span.icon {
+      font-size: 1.1rem;
+    }
+
+    .hero-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Riquadro e-mail evidenziata */
+    .email-callout {
+      margin-top: 0.5rem;
+      padding: 0.9rem 1rem;
+      border-radius: 1rem;
+      background: rgba(22, 163, 74, 0.06);
+      border: 1px solid rgba(22, 163, 74, 0.35);
+      max-width: 26rem;
+    }
+
+    .email-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--mendel-dark);
+      margin-bottom: 0.2rem;
+    }
+
+    .email-address {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-weight: 650;
+      font-size: 0.94rem;
+      color: var(--mendel-dark);
+      text-decoration: underline;
+      text-decoration-thickness: 0.08em;
+      text-underline-offset: 0.18em;
+      cursor: pointer;
+      word-break: break-all;
+    }
+
+    .email-icon {
+      font-size: 1rem;
+    }
+
+    .email-help {
+      margin-top: 0.25rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .hero-card {
+      background: radial-gradient(circle at top left, #bbf7d0 0, #22c55e 26%, #166534 60%, #022c22 100%);
+      border-radius: 2rem;
+      padding: 1.4rem;
+      color: #ecfdf5;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background: radial-gradient(circle at 10% 0%, rgba(250, 250, 250, 0.2) 0, transparent 55%);
+      opacity: 0.9;
+      pointer-events: none;
+    }
+
+    .hero-card-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-tagline {
+      font-size: 0.8rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      opacity: 0.8;
+      margin-bottom: 0.4rem;
+    }
+
+    .hero-card-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+
+    .hero-card-sub {
+      font-size: 0.88rem;
+      opacity: 0.9;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero-card-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero-card-badge {
+      font-size: 0.75rem;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.15);
+      border: 1px solid rgba(22, 163, 74, 0.7);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .hero-card-meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.9rem;
+      font-size: 0.78rem;
+    }
+
+    .meta-item {
+      padding: 0.55rem 0.65rem;
+      border-radius: 0.9rem;
+      background: rgba(15, 23, 42, 0.25);
+      border: 1px solid rgba(21, 128, 61, 0.7);
+    }
+
+    .meta-label {
+      font-size: 0.7rem;
+      opacity: 0.8;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .meta-value {
+      font-weight: 600;
+    }
+
+    .section-light {
+      background: var(--bg-light);
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.03em;
+      color: #020617;
+    }
+
+    .section-kicker {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--text-muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .section-intro {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      max-width: 36rem;
+      margin-bottom: 1.6rem;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .step-card {
+      background: var(--white);
+      border-radius: 1.25rem;
+      padding: 1rem;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+      font-size: 0.9rem;
+    }
+
+    .step-number {
+      width: 1.7rem;
+      height: 1.7rem;
+      border-radius: 999px;
+      background: rgba(22, 163, 74, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--mendel-dark);
+      margin-bottom: 0.5rem;
+    }
+
+    .step-title {
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+      font-size: 0.95rem;
+    }
+
+    .step-text {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .grid-two {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 1.75rem;
+      align-items: flex-start;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .pill {
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.16);
+      font-size: 0.78rem;
+      color: #0f172a;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.9rem;
+    }
+
+    .product-card {
+      background: var(--white);
+      border-radius: 1.1rem;
+      padding: 0.9rem;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      box-shadow: 0 12px 26px rgba(15, 23, 42, 0.06);
+      font-size: 0.86rem;
+    }
+
+    .product-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--text-muted);
+      margin-bottom: 0.15rem;
+    }
+
+    .product-title {
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .product-list {
+      margin: 0.1rem 0 0.4rem;
+      padding-left: 1rem;
+      color: var(--text-muted);
+    }
+
+    .product-list li {
+      margin-bottom: 0.15rem;
+    }
+
+    .product-note {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .video-wrapper {
+      border-radius: 1.4rem;
+      overflow: hidden;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      box-shadow: 0 18px 42px rgba(15, 23, 42, 0.35);
+      background: #020617;
+    }
+
+    .video-aspect {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+    }
+
+    .video-aspect iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      font-size: 0.86rem;
+    }
+
+    .info-card {
+      background: var(--white);
+      border-radius: 1.1rem;
+      padding: 0.9rem;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+    }
+
+    .info-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--text-muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .info-main {
+      font-weight: 600;
+      margin-bottom: 0.15rem;
+    }
+
+    .info-extra {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .bullets {
+      margin: 0.35rem 0 0.75rem;
+      padding-left: 1rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    footer {
+      border-top: 1px solid rgba(148, 163, 184, 0.4);
+      background: #020617;
+      color: #e5e7eb;
+      padding: 1.2rem 1.25rem 1.6rem;
+      margin-top: 1rem;
+    }
+
+    .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      font-size: 0.8rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      opacity: 0.85;
+    }
+
+    .footer-links a {
+      text-decoration: underline;
+      text-decoration-style: dotted;
+      text-underline-offset: 0.15em;
+    }
+
+    /* ---------------- GALLERIA + LIGHTBOX ---------------- */
+
+    .gallery-section {
+      padding-top: 0;
+      max-width: 1100px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .gallery-title {
+      font-size: 1.6rem;
+      text-align: center;
+      margin-bottom: 1.3rem;
+      letter-spacing: -0.02em;
+      color: #044c2b;
+    }
+
+    .gallery-subtitle {
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: -0.7rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .gallery-slider {
+      position: relative;
+      overflow: hidden;
+      border-radius: 1.3rem;
+      box-shadow: 0 10px 35px rgba(15, 23, 42, 0.22);
+      background: #000;
+    }
+
+    .slides {
+      width: 100%;
+    }
+
+    .slide {
+      width: 100%;
+      display: none;
+      object-fit: contain;
+      background: #000;
+      cursor: zoom-in;
+    }
+
+    .slide.active {
+      display: block;
+    }
+
+    .arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0,0,0,0.45);
+      border: none;
+      border-radius: 999px;
+      color: white;
+      font-size: 2rem;
+      width: 48px;
+      height: 48px;
+      cursor: pointer;
+      transition: 0.2s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .arrow:hover {
+      background: rgba(0,0,0,0.75);
+    }
+
+    .prev { left: 10px; }
+    .next { right: 10px; }
+
+    .thumbs {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      gap: 0.4rem;
+      margin-top: 0.9rem;
+      padding-bottom: 0.4rem;
+      scrollbar-width: thin;
+      justify-content: center;
+    }
+
+    .thumbs::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    .thumbs::-webkit-scrollbar-thumb {
+      background: rgba(148,163,184,0.7);
+      border-radius: 999px;
+    }
+
+    .thumb {
+      width: 90px;
+      height: 62px;
+      object-fit: cover;
+      opacity: 0.55;
+      border-radius: 0.5rem;
+      cursor: pointer;
+      transition: 0.18s;
+      border: 2px solid transparent;
+      flex: 0 0 auto;
+      background: #000;
+    }
+
+    .thumb:hover,
+    .thumb.active {
+      opacity: 1;
+      border-color: var(--mendel-green);
+    }
+
+    /* Lightbox fullscreen */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(6, 15, 25, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 60;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-image {
+      max-width: 90vw;
+      max-height: 90vh;
+      border-radius: 1rem;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.7);
+      background:#000;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 20px;
+      border: none;
+      background: rgba(15,23,42,0.8);
+      color: #f9fafb;
+      border-radius: 999px;
+      width: 40px;
+      height: 40px;
+      font-size: 1.4rem;
+      cursor: pointer;
+    }
+
+    .lightbox-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: rgba(15,23,42,0.85);
+      color: #f9fafb;
+      border-radius: 999px;
+      width: 46px;
+      height: 46px;
+      font-size: 1.8rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-arrow.prev { left: 24px; }
+    .lightbox-arrow.next { right: 24px; }
+
+    .gallery-helper {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 0.4rem;
+    }
+
+    @media (max-width: 880px) {
+      .hero-grid,
+      .grid-two,
+      .info-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .steps {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .products-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      header {
+        position: static;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .section {
+        padding-inline: 1rem;
+      }
+
+      .nav {
+        padding-inline: 1rem;
+      }
+
+      .hero-card {
+        margin-top: 0.7rem;
+      }
+
+      .gallery-section {
+        padding-inline: 1rem;
+      }
+
+      .thumb {
+        width: 70px;
+        height: 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+  <!-- HEADER -->
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <div class="brand-logo">GM</div>
+        <div>
+          <div class="brand-text-main">IIS “Gregorio Mendel”</div>
+          <div class="brand-text-sub">Villa Cortese (MI) · Indirizzo Agrario</div>
+        </div>
+      </div>
+      <div class="nav-cta">
+        <div class="nav-pill">Catalogo prodotti · 2025</div>
+        <a class="nav-link-main" href="https://agrariomendel.edu.it/notizie/1726-catalogo-prodotti-2025-iis-mendel-dal-giardino-delle-piante-lofficina-delle-fragranze" target="_blank" rel="noopener">
+          Pagina ufficiale
+          <span>↗</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="section hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-badge">Nuova edizione 2025</span>
+              <span>Dal giardino delle piante… l’officina delle fragranze</span>
+            </div>
+            <h1>
+              Catalogo Prodotti <span class="highlight">IIS Mendel</span> 2025
+            </h1>
+            <p class="hero-lead">
+              Esposizione e vendita di prodotti erboristici realizzati nella nostra scuola:
+              miscele aromatiche, oli extravergine aromatizzati, prodotti per la cura della persona,
+              candele e profumazioni per l’ambiente.
+            </p>
+
+            <div class="hero-info-bar">
+              <div class="hero-info-pill">
+                <strong>Quando</strong>
+                <span>Ritiro dal lunedì al venerdì · 9:20–15:00</span>
+              </div>
+              <div class="hero-info-pill">
+                <strong>Dove</strong>
+                <span>Via Ferrazzi 15 · Villa Cortese (MI)</span>
+              </div>
+            </div>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="https://agrariomendel.edu.it/allegati/all/5256-catalogo-prodotti-mendel-2025-per-stampa-compressed.pdf" target="_blank" rel="noopener">
+                <span class="icon">📘</span>
+                <span>Scarica il catalogo completo (PDF)</span>
+              </a>
+            </div>
+
+            <div class="email-callout">
+              <div class="email-label">Per ordinare</div>
+              <a
+                class="email-address"
+                href="mailto:laboratoriodichimica@agrariomendel.it?subject=Ordine%20Catalogo%20Prodotti%202025&body=Buongiorno,%0D%0Avorrei ordinare i seguenti prodotti dal Catalogo%202025:%0D%0A- N%C2%B0 articolo ... quantita%20...%0D%0A- N%C2%B0 articolo ... quantita%20...%0D%0A%0D%0AGrazie."
+              >
+                <span class="email-icon">✉️</span>
+                <span>laboratoriodichimica@agrariomendel.it</span>
+              </a>
+              <div class="email-help">
+                Se il link non si apre automaticamente, copia e incolla l’indirizzo
+                <strong>laboratoriodichimica@agrariomendel.it</strong> nel tuo programma di posta
+                e inserisci nell’oggetto <strong>“Ordine Catalogo Prodotti 2025”</strong>.
+              </div>
+            </div>
+
+            <p class="hero-note" style="margin-top: 0.7rem;">
+              Nella mail indica sempre <strong>N° articolo</strong> e
+              <strong>quantità desiderata</strong>. Una risposta ti confermerà disponibilità
+              e modalità di ritiro presso la scuola.
+            </p>
+          </div>
+
+          <aside class="hero-card" aria-label="Anteprima catalogo prodotti">
+            <div class="hero-card-inner">
+              <div class="hero-tagline">Laboratorio di Chimica &amp; Erboristeria</div>
+              <div class="hero-card-title">Dal giardino alla bottiglia</div>
+              <div class="hero-card-sub">
+                Materie prime coltivate nell’azienda agraria dell’Istituto, trasformate
+                in prodotti pronti all’uso attraverso attività di laboratorio e percorsi
+                didattici guidati.
+              </div>
+              <div class="hero-card-badges">
+                <span class="hero-card-badge">🌿 <span>Prodotti erboristici</span></span>
+                <span class="hero-card-badge">🧪 <span>Didattica laboratoriale</span></span>
+                <span class="hero-card-badge">🫙 <span>Lotti limitati</span></span>
+              </div>
+              <div class="hero-card-meta">
+                <div class="meta-item">
+                  <div class="meta-label">Linea gastronomica</div>
+                  <div class="meta-value">Miscele, oli, zuccheri aromatici</div>
+                </div>
+                <div class="meta-item">
+                  <div class="meta-label">Linea benessere</div>
+                  <div class="meta-value">Shampoo, bagnoschiuma, tonici, oleati</div>
+                </div>
+                <div class="meta-item">
+                  <div class="meta-label">Linea casa</div>
+                  <div class="meta-value">Candele profumate e saponi</div>
+                </div>
+                <div class="meta-item">
+                  <div class="meta-label">Referente progetto</div>
+                  <div class="meta-value">Prof. Cataldo Nieli</div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- COME ORDINARE -->
+    <section class="section section-light" id="come-ordinare">
+      <div class="container">
+        <div class="section-kicker">Come acquistare i prodotti</div>
+        <h2 class="section-title">Tre semplici passaggi per il tuo ordine</h2>
+        <p class="section-intro">
+          Tutte le informazioni di dettaglio – descrizioni, combinazioni e prezzi – sono riportate
+          nel catalogo ufficiale. La procedura di acquisto avviene tramite e-mail alla scuola.
+        </p>
+
+        <div class="steps">
+          <article class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-title">Consulta il catalogo (PDF)</div>
+            <p class="step-text">
+              Scarica il <strong>Catalogo Prodotti Mendel 2025</strong> e scegli le proposte
+              che preferisci. Ogni prodotto ha un <strong>numero identificativo</strong> e,
+              se previsto, una combinazione di elementi (miste, oli, cestini, ecc.).
+            </p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-title">Scrivi al Laboratorio di Chimica</div>
+            <p class="step-text">
+              Invia una mail a <strong>laboratoriodichimica@agrariomendel.it</strong> indicando:
+              <br />– <strong>N° articolo</strong><br />– <strong>Quantità desiderata</strong>
+            </p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-title">Conferma, ritiro e pagamento</div>
+            <p class="step-text">
+              Riceverai una risposta con la conferma dell’ordine e della disponibilità.
+              Il ritiro avverrà presso la scuola (dal lunedì al venerdì, 9:20–15:00)
+              con <strong>pagamento al momento del ritiro</strong>.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIE PRODOTTI + VIDEO -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-two">
+          <!-- Colonna prodotti -->
+          <div>
+            <div class="section-kicker">Cosa troverai nel catalogo</div>
+            <h2 class="section-title">Linee di prodotto e idee regalo</h2>
+            <p class="section-intro">
+              I prodotti nascono dall’incontro tra coltivazioni agrarie, competenze chimiche
+              ed erboristiche e creatività degli studenti. Nel catalogo 2025 sono presenti
+              diverse linee tematiche.
+            </p>
+
+            <div class="pill-row">
+              <span class="pill">Miscele aromatiche per cucina</span>
+              <span class="pill">Olio extravergine aromatizzato</span>
+              <span class="pill">Cura della persona</span>
+              <span class="pill">Candele e saponi</span>
+            </div>
+
+            <div class="products-grid">
+              <article class="product-card">
+                <div class="product-label">Linea gastronomica</div>
+                <div class="product-title">Miscele, taglieri e oli aromatizzati</div>
+                <ul class="product-list">
+                  <li>Miscele per carni rosse, bianche e verdure grigliate</li>
+                  <li>Taglieri in legno o ardesia con vasetti assortiti</li>
+                  <li>Olio EVO aromatizzato con timo, rosmarino, salvia e peperoncino</li>
+                  <li>Zuccheri aromatizzati (lavanda, cannella)</li>
+                </ul>
+                <div class="product-note">
+                  Idee regalo pronte: cestini, cassette e vassoi con combinazioni già pensate.
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="product-label">Linea benessere</div>
+                <div class="product-title">Cura del corpo e relax</div>
+                <ul class="product-list">
+                  <li>Shampoo alla lavanda, cedro e menta</li>
+                  <li>Bagnoschiuma al neroli, cedro, rosa, lavanda</li>
+                  <li>Tonici e oleati (lavanda, rosa, rosmarino)</li>
+                  <li>Unguenti e saponette di varie forme e colori</li>
+                </ul>
+                <div class="product-note">
+                  Cestini in tessuto, bauletti e set per bagno già composti e pronti da regalare.
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="product-label">Linea casa</div>
+                <div class="product-title">Candele e profumazioni ambiente</div>
+                <ul class="product-list">
+                  <li>Candele alla menta, vaniglia, fiori e boccioli</li>
+                  <li>Profumazioni con citronella, ylang, ambra</li>
+                </ul>
+                <div class="product-note">
+                  Perfette per creare atmosfera e valorizzare gli ambienti domestici.
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="product-label">Didattica &amp; sostenibilità</div>
+                <div class="product-title">Un progetto della scuola agraria</div>
+                <ul class="product-list">
+                  <li>Coltivazioni nell’azienda agraria dell’Istituto</li>
+                  <li>Trasformazione in laboratorio chimico ed erboristico</li>
+                  <li>Valorizzazione di filiere corte e uso consapevole delle risorse</li>
+                </ul>
+                <div class="product-note">
+                  Ogni acquisto sostiene attività di laboratorio e percorsi formativi.
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Colonna video -->
+          <div>
+            <div class="section-kicker">Video</div>
+            <h2 class="section-title">Presentazione del Catalogo 2025</h2>
+            <p class="section-intro">
+              Guarda il video di presentazione con le immagini dei prodotti, degli allestimenti
+              e del lavoro svolto dagli studenti e dai docenti del Mendel.
+            </p>
+            <div class="video-wrapper">
+              <div class="video-aspect">
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/Q3y8XduoWh0"
+                  title="Catalogo Prodotti 2025 IIS Mendel"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+            <p class="hero-note" style="margin-top: 0.7rem;">
+              Se il video non si carica correttamente nella pagina, puoi aprirlo direttamente su
+              <a href="https://youtu.be/Q3y8XduoWh0" target="_blank" rel="noopener" style="text-decoration: underline;">
+                YouTube
+              </a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERIA IMMAGINI CATALOGO -->
+    <section class="section section-light">
+      <div class="gallery-section">
+        <h2 class="gallery-title">Sfoglia il Catalogo 2025</h2>
+        <p class="gallery-subtitle">
+          Clicca sulle miniature o sulle pagine per ingrandirle a schermo intero.
+        </p>
+
+        <div class="gallery-slider">
+          <div class="slides">
+            <img src="img/catalogo/cat-01.jpg" alt="Catalogo pagina 1" class="slide active">
+            <img src="img/catalogo/cat-02.jpg" alt="Catalogo pagina 2" class="slide">
+            <img src="img/catalogo/cat-03.jpg" alt="Catalogo pagina 3" class="slide">
+            <img src="img/catalogo/cat-04.jpg" alt="Catalogo pagina 4" class="slide">
+            <img src="img/catalogo/cat-05.jpg" alt="Catalogo pagina 5" class="slide">
+            <img src="img/catalogo/cat-06.jpg" alt="Catalogo pagina 6" class="slide">
+            <img src="img/catalogo/cat-07.jpg" alt="Catalogo pagina 7" class="slide">
+            <img src="img/catalogo/cat-08.jpg" alt="Catalogo pagina 8" class="slide">
+            <img src="img/catalogo/cat-09.jpg" alt="Catalogo pagina 9" class="slide">
+            <img src="img/catalogo/cat-10.jpg" alt="Catalogo pagina 10" class="slide">
+            <img src="img/catalogo/cat-11.jpg" alt="Catalogo pagina 11" class="slide">
+            <img src="img/catalogo/cat-12.jpg" alt="Catalogo pagina 12" class="slide">
+            <img src="img/catalogo/cat-13.jpg" alt="Catalogo pagina 13" class="slide">
+            <img src="img/catalogo/cat-14.jpg" alt="Catalogo pagina 14" class="slide">
+          </div>
+          <button class="arrow prev" type="button" aria-label="Pagina precedente">❮</button>
+          <button class="arrow next" type="button" aria-label="Pagina successiva">❯</button>
+        </div>
+
+        <div class="gallery-helper">
+          Suggerimento: usa le frecce oppure scorri le miniature orizzontalmente.
+        </div>
+
+        <div class="thumbs">
+          <img src="img/catalogo/cat-01.jpg" alt="Miniatura 1" class="thumb active">
+          <img src="img/catalogo/cat-02.jpg" alt="Miniatura 2" class="thumb">
+          <img src="img/catalogo/cat-03.jpg" alt="Miniatura 3" class="thumb">
+          <img src="img/catalogo/cat-04.jpg" alt="Miniatura 4" class="thumb">
+          <img src="img/catalogo/cat-05.jpg" alt="Miniatura 5" class="thumb">
+          <img src="img/catalogo/cat-06.jpg" alt="Miniatura 6" class="thumb">
+          <img src="img/catalogo/cat-07.jpg" alt="Miniatura 7" class="thumb">
+          <img src="img/catalogo/cat-08.jpg" alt="Miniatura 8" class="thumb">
+          <img src="img/catalogo/cat-09.jpg" alt="Miniatura 9" class="thumb">
+          <img src="img/catalogo/cat-10.jpg" alt="Miniatura 10" class="thumb">
+          <img src="img/catalogo/cat-11.jpg" alt="Miniatura 11" class="thumb">
+          <img src="img/catalogo/cat-12.jpg" alt="Miniatura 12" class="thumb">
+          <img src="img/catalogo/cat-13.jpg" alt="Miniatura 13" class="thumb">
+          <img src="img/catalogo/cat-14.jpg" alt="Miniatura 14" class="thumb">
+        </div>
+      </div>
+    </section>
+
+    <!-- LIGHTBOX FULLSCREEN -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" type="button" aria-label="Chiudi">✕</button>
+      <button class="lightbox-arrow prev" type="button" aria-label="Precedente">❮</button>
+      <img src="" alt="Pagina catalogo ingrandita" class="lightbox-image">
+      <button class="lightbox-arrow next" type="button" aria-label="Successiva">❯</button>
+    </div>
+
+    <!-- INFO PRATICHE -->
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-kicker">Informazioni utili</div>
+        <h2 class="section-title">Dove siamo e come contattarci</h2>
+        <p class="section-intro">
+          Il ritiro dei prodotti avviene presso la sede dell’Istituto. Tutti i dettagli operativi
+          (ordine, disponibilità, conferma) sono gestiti via mail con il Laboratorio di Chimica.
+        </p>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <div class="info-label">Contatti</div>
+            <div class="info-main">Laboratorio di Chimica – IIS “Gregorio Mendel”</div>
+            <div class="info-extra">
+              E-mail: <a href="mailto:laboratoriodichimica@agrariomendel.it">laboratoriodichimica@agrariomendel.it</a><br />
+              Tel. segreteria: 0331 434 311<br />
+              <span>Referente progetto: Prof. Cataldo Nieli</span>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <div class="info-label">Indirizzo</div>
+            <div class="info-main">IIS “Gregorio Mendel” – Villa Cortese (MI)</div>
+            <div class="info-extra">
+              Via Ferrazzi, 15<br />
+              20035 Villa Cortese (MI)<br />
+              Sito istituzionale: <a href="https://agrariomendel.edu.it" target="_blank" rel="noopener">agrariomendel.edu.it</a>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <div class="info-label">Ritiro e pagamento</div>
+            <div class="info-main">Su conferma via mail</div>
+            <div class="info-extra">
+              <ul class="bullets">
+                <li>Ritiro presso la scuola: <strong>lun–ven, 9:20–15:00</strong></li>
+                <li>Pagamento <strong>al momento del ritiro</strong></li>
+                <li>Disponibilità soggetta a esaurimento scorte</li>
+              </ul>
+              <span style="font-size: 0.8rem; color: #9ca3af;">
+                Tutte le condizioni aggiornate sono riportate nella notizia ufficiale
+                e nel catalogo PDF pubblicati sul sito dell’Istituto.
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        © 2025 IIS “Gregorio Mendel” – Villa Cortese (MI).<br>
+        Pagina creata dall’<strong>IIS MENDEL di Villa Cortese (MI)</strong>.<br>
+        <span style="opacity: 0.8;">Dal giardino delle piante… l’officina delle fragranze.</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://agrariomendel.edu.it/notizie/1726-catalogo-prodotti-2025-iis-mendel-dal-giardino-delle-piante-lofficina-delle-fragranze" target="_blank" rel="noopener">
+          Notizia ufficiale
+        </a>
+        <a href="https://agrariomendel.edu.it/allegati/all/5256-catalogo-prodotti-mendel-2025-per-stampa-compressed.pdf" target="_blank" rel="noopener">
+          Catalogo PDF
+        </a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener">
+          Instagram scuola
+        </a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- SCRIPT GALLERIA + LIGHTBOX -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const slides = document.querySelectorAll(".slide");
+  const thumbs = document.querySelectorAll(".thumb");
+  const prevBtn = document.querySelector(".arrow.prev");
+  const nextBtn = document.querySelector(".arrow.next");
+
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImg = document.querySelector(".lightbox-image");
+  const lightboxPrev = document.querySelector(".lightbox-arrow.prev");
+  const lightboxNext = document.querySelector(".lightbox-arrow.next");
+  const lightboxClose = document.querySelector(".lightbox-close");
+
+  let index = 0;
+
+  function showSlide(i) {
+    slides.forEach(s => s.classList.remove("active"));
+    thumbs.forEach(t => t.classList.remove("active"));
+    slides[i].classList.add("active");
+    thumbs[i].classList.add("active");
+    index = i;
+    if (lightbox.classList.contains("open")) {
+      lightboxImg.src = slides[index].src;
+    }
+  }
+
+  function nextSlide() {
+    const newIndex = (index + 1) % slides.length;
+    showSlide(newIndex);
+  }
+
+  function prevSlide() {
+    const newIndex = (index - 1 + slides.length) % slides.length;
+    showSlide(newIndex);
+  }
+
+  // Pulsanti slider
+  nextBtn.addEventListener("click", nextSlide);
+  prevBtn.addEventListener("click", prevSlide);
+
+  // Thumbnails
+  thumbs.forEach((thumb, i) => {
+    thumb.addEventListener("click", () => showSlide(i));
+  });
+
+  // Autoplay ogni 6 secondi
+  setInterval(nextSlide, 6000);
+
+  // Lightbox open (click su slide grande)
+  slides.forEach((slide, i) => {
+    slide.addEventListener("click", () => {
+      lightbox.classList.add("open");
+      lightboxImg.src = slide.src;
+      index = i;
+    });
+  });
+
+  // Lightbox controls
+  lightboxNext.addEventListener("click", nextSlide);
+  lightboxPrev.addEventListener("click", prevSlide);
+
+  lightboxClose.addEventListener("click", () => {
+    lightbox.classList.remove("open");
+  });
+
+  // Chiudi cliccando sullo sfondo
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) {
+      lightbox.classList.remove("open");
+    }
+  });
+
+  // ESC per chiudere
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && lightbox.classList.contains("open")) {
+      lightbox.classList.remove("open");
+    }
+  });
+});
+</script>
+</body>
+</html>
