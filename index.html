@@ -196,6 +196,8 @@
       border-radius: 999px;
     }
 
+    .hero-dates { font-size: 1.05rem; color: var(--mendel-dark); background: rgba(250, 204, 21, 0.22); border-left: 4px solid var(--mendel-green); padding: 0.6rem 0.9rem; border-radius: 0.6rem; max-width: 36rem; margin: 0 0 1rem; }
+
     .hero-lead {
       font-size: 0.98rem;
       color: var(--text-muted);
@@ -840,6 +842,7 @@
             <h1>
               Catalogo Prodotti <span class="highlight">IIS Mendel</span> 2026
             </h1>
+            <p class="hero-dates"><strong>Venerdì 11</strong> dicembre (eccezionalmente alla sera), <strong>sabato 12</strong> e <strong>domenica 13</strong> dicembre. Ma anche <strong>sabato 19</strong> e <strong>domenica 20</strong> dicembre.</p>
             <p class="hero-lead">
               Esposizione e vendita di prodotti erboristici realizzati nella nostra scuola:
               miscele aromatiche, olio extravergine aromatizzato, prodotti per la cura della persona,
@@ -1080,56 +1083,6 @@
       </div>
     </section>
 
-    <!-- GALLERIA IMMAGINI CATALOGO -->
-    <section class="section section-light">
-      <div class="gallery-section">
-        <h2 class="gallery-title">Sfoglia il Catalogo 2026</h2>
-        <p class="gallery-subtitle">
-          Clicca sulle pagine per ingrandirle a schermo intero.
-        </p>
-
-        <div class="gallery-slider">
-          <div class="slides">
-            <img src="Catalogo_Mendel_2026_pag1.jpg" alt="Catalogo pagina 1" class="slide active">
-            <img src="Catalogo_Mendel_2026_pag2.jpg" alt="Catalogo pagina 2" class="slide">
-            <img src="Catalogo_Mendel_2026_pag3.jpg" alt="Catalogo pagina 3" class="slide">
-            <img src="Catalogo_Mendel_2026_pag4.jpg" alt="Catalogo pagina 4" class="slide">
-            <img src="Catalogo_Mendel_2026_pag5.jpg" alt="Catalogo pagina 5" class="slide">
-            <img src="Catalogo_Mendel_2026_pag6.jpg" alt="Catalogo pagina 6" class="slide">
-            <img src="Catalogo_Mendel_2026_pag7.jpg" alt="Catalogo pagina 7" class="slide">
-            <img src="Catalogo_Mendel_2026_pag8.jpg" alt="Catalogo pagina 8" class="slide">
-            <img src="Catalogo_Mendel_2026_pag9.jpg" alt="Catalogo pagina 9" class="slide">
-          </div>
-          <button class="arrow prev" type="button" aria-label="Pagina precedente">❮</button>
-          <button class="arrow next" type="button" aria-label="Pagina successiva">❯</button>
-        </div>
-
-        <div class="gallery-helper">
-          Usa le frecce oppure scorri e clicca sulle miniature qui sotto.
-        </div>
-
-        <div class="thumbs">
-          <img src="Catalogo_Mendel_2026_pag1.jpg" alt="Miniatura 1" class="thumb active">
-          <img src="Catalogo_Mendel_2026_pag2.jpg" alt="Miniatura 2" class="thumb">
-          <img src="Catalogo_Mendel_2026_pag3.jpg" alt="Miniatura 3" class="thumb">
-          <img src="Catalogo_Mendel_2026_pag4.jpg" alt="Miniatura 4" class="thumb">
-          <img src="Catalogo_Mendel_2026_pag5.jpg" alt="Miniatura 5" class="thumb">
-          <img src="Catalogo_Mendel_2026_pag6.jpg" alt="Miniatura 6" class="thumb">
-          <img src="Catalogo_Mendel_2026_pag7.jpg" alt="Miniatura 7" class="thumb">
-          <img src="Catalogo_Mendel_2026_pag8.jpg" alt="Miniatura 8" class="thumb">
-          <img src="Catalogo_Mendel_2026_pag9.jpg" alt="Miniatura 9" class="thumb">
-        </div>
-      </div>
-    </section>
-
-    <!-- LIGHTBOX FULLSCREEN -->
-    <div class="lightbox" id="lightbox" aria-hidden="true">
-      <button class="lightbox-close" type="button" aria-label="Chiudi">✕</button>
-      <button class="lightbox-arrow prev" type="button" aria-label="Precedente">❮</button>
-      <img src="" alt="Pagina catalogo ingrandita" class="lightbox-image">
-      <button class="lightbox-arrow next" type="button" aria-label="Successiva">❯</button>
-    </div>
-
     <!-- INFO PRATICHE -->
     <section class="section section-light">
       <div class="container">
@@ -1204,84 +1157,9 @@
   </footer>
 </div>
 
-<!-- SCRIPT GALLERIA + LIGHTBOX -->
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  const slides = document.querySelectorAll(".slide");
-  const thumbs = document.querySelectorAll(".thumb");
-  const prevBtn = document.querySelector(".arrow.prev");
-  const nextBtn = document.querySelector(".arrow.next");
-
-  const lightbox = document.getElementById("lightbox");
-  const lightboxImg = document.querySelector(".lightbox-image");
-  const lightboxPrev = document.querySelector(".lightbox-arrow.prev");
-  const lightboxNext = document.querySelector(".lightbox-arrow.next");
-  const lightboxClose = document.querySelector(".lightbox-close");
-
-  let index = 0;
-
-  function showSlide(i) {
-    slides.forEach(s => s.classList.remove("active"));
-    thumbs.forEach(t => t.classList.remove("active"));
-    slides[i].classList.add("active");
-    thumbs[i].classList.add("active");
-    index = i;
-    if (lightbox.classList.contains("open")) {
-      lightboxImg.src = slides[index].src;
-    }
-  }
-
-  function nextSlide() {
-    const newIndex = (index + 1) % slides.length;
-    showSlide(newIndex);
-  }
-
-  function prevSlide() {
-    const newIndex = (index - 1 + slides.length) % slides.length;
-    showSlide(newIndex);
-  }
-
-  nextBtn.addEventListener("click", nextSlide);
-  prevBtn.addEventListener("click", prevSlide);
-
-  thumbs.forEach((thumb, i) => {
-    thumb.addEventListener("click", () => showSlide(i));
-  });
-
-  setInterval(nextSlide, 6000);
-
-  slides.forEach((slide, i) => {
-    slide.addEventListener("click", () => {
-      lightbox.classList.add("open");
-      lightboxImg.src = slide.src;
-      index = i;
-    });
-  });
-
-  lightboxNext.addEventListener("click", nextSlide);
-  lightboxPrev.addEventListener("click", prevSlide);
-
-  lightboxClose.addEventListener("click", () => {
-    lightbox.classList.remove("open");
-  });
-
-  lightbox.addEventListener("click", (e) => {
-    if (e.target === lightbox) {
-      lightbox.classList.remove("open");
-    }
-  });
-
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && lightbox.classList.contains("open")) {
-      lightbox.classList.remove("open");
-    }
-  });
-});
-</script>
 <button id="topBtn" type="button" aria-label="Torna su" title="Torna su">↑</button>
 <script>
 (function(){var b=document.getElementById("topBtn");window.addEventListener("scroll",function(){b.classList.toggle("show",window.scrollY>400)});b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});})();
 </script>
 </body>
 </html>
-
